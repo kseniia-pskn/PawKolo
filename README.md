@@ -2,7 +2,7 @@
 
 **[Open the interactive tour](https://kseniia-pskn.github.io/PawKolo/?lang=en)** · [Українська](README.uk.md)
 
-**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.8
+**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.9.1
 
 A family can join a neighborhood group once, arrange a walk for one dog and book a checkup for a cat. Switching the active pet changes the services on screen. It leaves group membership, authorship and moderation rights intact.
 
@@ -23,11 +23,11 @@ flowchart TD
     C --> V["Species-specific services"]
 ```
 
-## Real Accounts · 0.8
+## Cloud · 0.9.1
 
-The private Wi-Fi pilot adds independent pet parent accounts. Sign in on another device to see the same pets, photos, posts and walks. A parent can message another member, block contact, export a copy of personal data or delete the account. The demo remains separate.
+One parent account can manage several pets. The invite-only Cloud pilot supports internet sync, chats, reporting, blocking, export and deletion. Demo and Mac data remain separate. The operator has technical access to chat content. Apple and Google login and APNs still require separate setup.
 
-The Mac hosts the pilot database. Its operator can read messages. In the default solo test, codes appear on the Mac. Apple, Google and push support still need live provider validation. There is no public sign-up.
+[Privacy](https://kseniia-pskn.github.io/PawKolo/privacy.html#en) · [Rules and support](https://kseniia-pskn.github.io/PawKolo/support.html#en)
 
 ## Explore & Walks · 0.7
 
@@ -101,6 +101,7 @@ flowchart TD
     F --> G["Groups, walks, friendships and feed"]
     A --> H["Account service over HTTPS"]
     H --> I["SQLite on Mac"]
+    H --> K["Cloud · PostgreSQL + private photos"]
     H --> J["Private messages and scoped social data"]
 ```
 
