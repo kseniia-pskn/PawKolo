@@ -2,7 +2,7 @@
 
 **[Open the interactive tour](https://kseniia-pskn.github.io/PawKolo/?lang=en)** · [Українська](README.uk.md)
 
-**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.9.1
+**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.9.2
 
 A family can join a neighborhood group once, arrange a walk for one dog and book a checkup for a cat. Switching the active pet changes the services on screen. It leaves group membership, authorship and moderation rights intact.
 
@@ -23,9 +23,9 @@ flowchart TD
     C --> V["Species-specific services"]
 ```
 
-## Cloud · 0.9.1
+## Cloud · 0.9.2
 
-One parent account can manage several pets. The invite-only Cloud pilot supports internet sync, chats, reporting, blocking, export and deletion. Demo and Mac data remain separate. The operator has technical access to chat content. Apple and Google login and APNs still require separate setup.
+One parent account can manage several pets. The invite-only Cloud pilot supports internet sync, chats, reporting, blocking, export and deletion. Demo and Mac data remain separate. The operator has technical access to chat content. The latest private build adds linked Google login, verified email recovery for approved accounts, a notification center and on-device reminders. Apple login and remote push are pending.
 
 [Privacy](https://kseniia-pskn.github.io/PawKolo/privacy.html#en) · [Rules and support](https://kseniia-pskn.github.io/PawKolo/support.html#en)
 
