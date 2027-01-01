@@ -2,7 +2,7 @@
 
 **[Open the interactive tour](https://kseniia-pskn.github.io/PawKolo/?lang=en)** · [Українська](README.uk.md)
 
-**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.7
+**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.8
 
 A family can join a neighborhood group once, arrange a walk for one dog and book a checkup for a cat. Switching the active pet changes the services on screen. It leaves group membership, authorship and moderation rights intact.
 
@@ -22,6 +22,12 @@ flowchart TD
     D --> W["Friendships and walks"]
     C --> V["Species-specific services"]
 ```
+
+## Real Accounts · 0.8
+
+The private Wi-Fi pilot adds independent pet parent accounts. Sign in on another device to see the same pets, photos, posts and walks. A parent can message another member, block contact, export a copy of personal data or delete the account. The demo remains separate.
+
+The Mac hosts the pilot database. Its operator can read messages. In the default solo test, codes appear on the Mac. Apple, Google and push support still need live provider validation. There is no public sign-up.
 
 ## Explore & Walks · 0.7
 
@@ -81,7 +87,7 @@ A business can assign multiple employees to a service. An independent profession
 
 ## Engineering notes
 
-SwiftUI views use a Swift domain model shared with an optional local HTTPS test room. Tests exercise membership changes, revoked privileges, comment ownership and calendar conflicts. The pilot uses sample data and switchable test identities. Bookings, business reviews and shelter conversations stay on the test device.
+SwiftUI views use a Swift domain model shared with an optional local HTTPS test room. Tests exercise membership changes, revoked privileges, comment ownership and calendar conflicts. The local demo uses sample data and switchable test identities. Bookings, business reviews and shelter conversations stay on the test device.
 
 ## Architecture
 
@@ -93,6 +99,9 @@ flowchart TD
     C --> E["Bookings, reviews and shelter inquiries"]
     D --> F["Three test profiles"]
     F --> G["Groups, walks, friendships and feed"]
+    A --> H["Account service over HTTPS"]
+    H --> I["SQLite on Mac"]
+    H --> J["Private messages and scoped social data"]
 ```
 
 ## Roadmap
