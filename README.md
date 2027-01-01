@@ -2,7 +2,7 @@
 
 **[Open the interactive tour](https://kseniia-pskn.github.io/PawKolo/?lang=en)** · [Українська](README.uk.md)
 
-**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.5
+**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.6
 
 A family can join a neighborhood group once, arrange a walk for one dog and book a checkup for a cat. Switching the active pet changes the services on screen. It leaves group membership, authorship and moderation rights intact.
 
@@ -22,6 +22,12 @@ flowchart TD
     D --> W["Friendships and walks"]
     C --> V["Species-specific services"]
 ```
+
+## Social & Identity · 0.6
+
+A parent can share a profile with friends, set a separate audience for each section and introduce several pets. Each pet has a photo gallery, play preferences and notes for a first meeting.
+
+In the feed, mention people or pets, reply, react and bookmark a post. Nearby results use the city and district in a profile. Sharing a post with a group respects the original audience. Members can vote on plans, RSVP to a walk and create albums. A bell collects activity inside the app.
 
 ## Inside the app
 
@@ -49,8 +55,9 @@ flowchart TD
 
 | Role | Scope |
 | --- | --- |
-| Founder | Edits the group, manages administrators and can delete the group. |
+| Founder | Edits the group, appoints administrators and moderators and can delete the group. |
 | Administrator | Reviews requests, moderates posts and comments, and removes ordinary members. |
+| Moderator | Pins posts, reviews reports, removes content and checks the group activity log. |
 | Member | Contributes to discussions and can remove their own content. |
 | Visitor | Can discover both group types. Private discussions and membership lists stay hidden until approval. |
 
