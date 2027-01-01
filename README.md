@@ -2,7 +2,7 @@
 
 **[Open the interactive tour](https://kseniia-pskn.github.io/PawKolo/?lang=en)** · [Українська](README.uk.md)
 
-**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.6
+**An iOS community for pet parents in Kyiv**  ·  SwiftUI  ·  iOS 17+  ·  Ukrainian interface  ·  Pilot 0.7
 
 A family can join a neighborhood group once, arrange a walk for one dog and book a checkup for a cat. Switching the active pet changes the services on screen. It leaves group membership, authorship and moderation rights intact.
 
@@ -22,6 +22,20 @@ flowchart TD
     D --> W["Friendships and walks"]
     C --> V["Species-specific services"]
 ```
+
+## Explore & Walks · 0.7
+
+Look for parks, dog runs, cafés, restaurants, hotels and clinics. Combine a district, amenities and ratings. Suggest a place for review or add photos and a review to a published listing. The sample places in Kyiv are fictional.
+
+Save two to six stops. Request walking directions for those stops from Apple Maps, without sharing your current location. Find companions by species, size, pace and play preferences.
+
+| Walk | When the meeting point appears |
+| --- | --- |
+| Open | After an eligible participant joins. |
+| Closed by default | After the organizer accepts the request. |
+| Before joining | Only the district appears in the listing. |
+
+The organizer can cancel the walk. Leaving removes access to the route in the next refresh. Local switchable profiles are intended for testing.
 
 ## Social & Identity · 0.6
 
@@ -67,7 +81,7 @@ A business can assign multiple employees to a service. An independent profession
 
 ## Engineering notes
 
-SwiftUI views use a Swift domain model shared with an optional local HTTPS test room. Tests exercise membership changes, revoked privileges, comment ownership and calendar conflicts. The pilot uses sample data and switchable test identities. Bookings, reviews and shelter conversations stay on the test device.
+SwiftUI views use a Swift domain model shared with an optional local HTTPS test room. Tests exercise membership changes, revoked privileges, comment ownership and calendar conflicts. The pilot uses sample data and switchable test identities. Bookings, business reviews and shelter conversations stay on the test device.
 
 ## Architecture
 
